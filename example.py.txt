@@ -1,0 +1,1 @@
+from pathlib import Path; from source_review import review; import json; print(json.dumps(review(Path('review-source.txt').read_text()),indent=2))

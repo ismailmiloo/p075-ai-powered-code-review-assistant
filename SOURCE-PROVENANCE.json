@@ -1,0 +1,37 @@
+{
+  "id": "P075",
+  "copied_files": [
+    {
+      "path": "source_review.py",
+      "source": "Agent-Learning-Lab/full-completion/D-agents-retrieval/source_review.py",
+      "sha256": "8462bcc11aeff3d6300d16fd8d332302eddd9bb8a2d29b16ed4447e76f7afb79",
+      "transform": "none; byte-exact"
+    },
+    {
+      "path": "review-source.txt",
+      "source": "Agent-Learning-Lab/full-completion/D-agents-retrieval/review-source.txt",
+      "sha256": "59bc212965e595557b41ce9ced86e0d000fd39e92bf16c2baedfa1ee20145ea9",
+      "transform": "none; byte-exact"
+    },
+    {
+      "path": "test_review.py",
+      "source": "Agent-Learning-Lab/full-completion/D-agents-retrieval/test_review.py",
+      "sha256": "144c705ef8cfd7db339f2faacf40c442c3eebe4306e920068a5614d78e85af15",
+      "transform": "none; byte-exact"
+    },
+    {
+      "path": "LICENSE",
+      "source": "Agent-Learning-Lab/full-completion/D-agents-retrieval/LICENSE",
+      "sha256": "f6a1c23ac863f872e6bdef5d1c25545f73bd67a2b4ffc84cde7a4caada978c0e",
+      "transform": "none; byte-exact"
+    }
+  ],
+  "shared_origin": "P075 uses source_review.review, a separate finite AST pattern scanner.",
+  "rights": "UNKNOWN_NOT_CLEARED; existing notice preserved, no new grant",
+  "acceptance_catalog_record": "75",
+  "production_changes": false,
+  "selected_test_modules": [
+    "test_review"
+  ],
+  "fixture_notice": "Existing synthetic fixture rights notice retained verbatim in corpus.json/LICENSE; no new rights assertion."
+}
